@@ -1,0 +1,52 @@
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+error: remote upstream already exists.
+origin	https://github.com/bibidonia-ops/fork-entrainment.git (fetch)
+origin	https://github.com/bibidonia-ops/fork-entrainment.git (push)
+upstream	https://github.com/kontur-courses/git.git (fetch)
+upstream	https://github.com/kontur-courses/git.git (push)
+remote: 
+remote: Create a pull request for 'B1' on GitHub by visiting:        
+remote:      https://github.com/bibidonia-ops/fork-entrainment/pull/new/B1        
+remote: 
+To https://github.com/bibidonia-ops/fork-entrainment.git
+ * [new branch]      B1 -> B1
+branch 'B1' set up to track 'origin/B1'.
+ 1003  git add upstream https://github.com/kontur-courses/git.git
+ 1004  git remote add upstream https://github.com/kontur-courses/git.git
+ 1005  git remote -v
+ 1006  git switch -c "B1"
+ 1007  git remote add https://github.com/kontur-courses/git.git 2>&1 |tee -a ../worklog-entrainement-fork
+ 1008  git remote add https://github.com/kontur-courses/git.git 2>&1 |tee -a ../worklog-entrainement-fork
+ 1009  git remote add upstream https://github.com/kontur-courses/git.git 2>&1 |tee -a ../worklog-entrainement-fork
+ 1010  git remote -v 2>&1 |tee -a ../worklog-entrainement-fork
+ 1011  cat ../worklog-entrainement-fork 2>&1 |tee -a ../worklog-entraineemnt-fork
+ 1012  mv ../worklog-entrainement-fork ../worklog-entrainement-fork.txt
+ 1013  git add README.md 2>&1 |tee -a ../worklog-entrainement-fork.txt
+ 1014  git commit -m
+ 1015  git commit -m "petitemodif"
+ 1016  git push -u origin B1 2>&1 |tee -a ../worklog-entrainement-fork.txt
+ 1017  history >> ../worklog-entrainement-fork
+ 1018  grep ghp_ 
