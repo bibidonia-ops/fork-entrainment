@@ -53,3 +53,5 @@
 6. Пройти игру-квест https://github.com/hgarc014/git-game
 7. Пройти интерактивную игру про работу с ветками http://pcottle.github.io/learnGitBranching/
 8. Прочитать официальную книгу по git: http://git-scm.com/book/ru/v2 Первые три главы обязательны для уверенного использования git
+
+Et si on faisait un README en Français #DONIA
